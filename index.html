@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<!--
+  LESSON 1: HTML = the CONTENT and STRUCTURE of a page.
+  Everything is written as "tags": <tag> opens, </tag> closes.
+  This grey block is a COMMENT: the browser ignores it.
+  Comments are notes for humans (like this one).
+-->
+<html lang="en">
+
+<!-- <head> = information ABOUT the page (not shown on screen) -->
+<head>
+  <meta charset="UTF-8">                                      <!-- lets us use ₹, emojis, Hindi/Telugu text -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- makes it work on phones -->
+  <title>Preetham | Law Graduate</title>                     <!-- text shown on the browser tab -->
+  <link rel="stylesheet" href="style.css">                    <!-- connects our design file (CSS) -->
+</head>
+
+<!-- <body> = everything you SEE on the page -->
+<body>
+
+  <!-- ===== TOP BAR ===== -->
+  <header class="topbar">
+    <a href="#" class="logo">Preetham</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">What I do</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO: the first thing visitors see ===== -->
+  <section class="hero">
+    <p class="eyebrow">Law Graduate · Legal &amp; Tax Tech</p>
+    <h1>Hi, I'm <span class="highlight">Preetham</span></h1>
+    <p class="intro">
+      I Have an understanding of law, as I am a Law Graduate and a Tax Consultant too.
+    </p>
+    <a href="#contact" class="button">Get in touch</a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <h2>About me</h2>
+    <p>
+      I recently completed my law degree (LL.B.) and Alongside, I'm learning web development
+      and building practical tools that save professionals time.
+    </p>
+  </section>
+
+  <!-- ===== WHAT I DO: three "cards" side by side ===== -->
+  <section id="work" class="section">
+    <h2>What I do</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>⚖️ Legal knowledge</h3>
+        <p>Contracts, GST and tax law, compliance for small businesses.</p>
+      </div>
+      <div class="card">
+        <h3>💻 Websites</h3>
+        <p>Clean, mobile-friendly websites for local businesses.</p>
+      </div>
+      <div class="card">
+        <h3>🛠️ Tools</h3>
+        <p>Software that automates repetitive work for CAs and advocates.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:preetham.lawgrad@gmail.com">preetham.lawgrad@gmail.com</a></p>
+    <p>City: Hyderabad, India</p>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Preetham</p>
+  </footer>
+
+</body>
+</html>
