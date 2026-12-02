@@ -11,6 +11,23 @@
   --paper: #fbfaf7;     /* page background */
   --text: #2b2b2b;      /* normal text */
   --muted: #6b6b6b;     /* lighter text */
+
+  /* LESSON 2: colours named by their JOB, so dark mode can swap them */
+  --heading: #14213d;   /* headings and links */
+  --card: white;        /* background of the cards */
+  --line: #e6e2d8;      /* thin border lines */
+}
+
+/* LESSON 2: DARK MODE
+   When JavaScript adds class="dark" to <body>, these values replace the ones above.
+   Every element that uses var(--...) changes colour by itself. */
+body.dark {
+  --paper: #1b1b1b;
+  --text: #e8e6e0;
+  --muted: #a9b0bf;
+  --heading: #f3e9c6;
+  --card: #1a2336;
+  --line: #2e3a52;
 }
 
 /* --- Basic reset: same starting point in every browser --- */
@@ -28,7 +45,7 @@ body {
 }
 
 a {
-  color: var(--navy);
+  color: var(--heading);
 }
 
 /* --- Top bar --- */
@@ -62,6 +79,24 @@ nav a:hover {                       /* when the mouse is over a link */
   color: var(--gold);
 }
 
+/* --- LESSON 2: dark mode button --- */
+.theme-button {
+  background: transparent;          /* see-through: the navy bar shows behind it */
+  color: white;
+  border: 1px solid var(--gold);
+  border-radius: 20px;
+  padding: 5px 14px;
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  cursor: pointer;                  /* shows the hand icon */
+}
+
+.theme-button:hover {
+  background: var(--gold);
+  color: var(--navy);
+}
+
 /* --- Hero --- */
 .hero {
   max-width: 820px;
@@ -80,7 +115,7 @@ nav a:hover {                       /* when the mouse is over a link */
 
 h1 {
   font-size: clamp(2.2rem, 6vw, 3.6rem);   /* smaller on phones, bigger on laptops */
-  color: var(--navy);
+  color: var(--heading);
   line-height: 1.15;
   margin: 12px 0 20px;
 }
@@ -106,6 +141,15 @@ h1 {
   font-family: Arial, sans-serif;
 }
 
+body.dark .button {                 /* navy on a dark page would disappear, so use gold */
+  background: var(--gold);
+  color: var(--navy);
+}
+
+body.dark .button:hover {
+  background: white;
+}
+
 .button:hover {
   background: var(--gold);
   color: var(--navy);
@@ -119,7 +163,7 @@ h1 {
 }
 
 h2 {
-  color: var(--navy);
+  color: var(--heading);
   font-size: 1.8rem;
   margin-bottom: 16px;
   border-bottom: 3px solid var(--gold);
@@ -135,14 +179,14 @@ h2 {
 }
 
 .card {
-  background: white;
-  border: 1px solid #e6e2d8;
+  background: var(--card);
+  border: 1px solid var(--line);
   border-radius: 10px;
   padding: 22px;
 }
 
 .card h3 {
-  color: var(--navy);
+  color: var(--heading);
   margin-bottom: 8px;
 }
 
@@ -153,5 +197,5 @@ h2 {
   margin-top: 40px;
   color: var(--muted);
   font-size: 0.9rem;
-  border-top: 1px solid #e6e2d8;
+  border-top: 1px solid var(--line);
 }
