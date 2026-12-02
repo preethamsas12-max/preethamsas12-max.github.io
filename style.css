@@ -16,6 +16,8 @@
   --heading: #14213d;   /* headings and links */
   --card: white;        /* background of the cards */
   --line: #e6e2d8;      /* thin border lines */
+  --box-line: #8a8578;  /* border of the boxes people type in */
+  --error: #b3261e;     /* red for mistakes in the form */
 }
 
 /* LESSON 2: DARK MODE
@@ -28,6 +30,8 @@ body.dark {
   --heading: #f3e9c6;
   --card: #262626;
   --line: #3a3a3a;
+  --box-line: #8a8a8a;
+  --error: #ff9a90;     /* lighter red: dark red is hard to read on a dark page */
 }
 
 /* --- Basic reset: same starting point in every browser --- */
@@ -188,6 +192,75 @@ h2 {
 .card h3 {
   color: var(--heading);
   margin-bottom: 8px;
+}
+
+/* --- LESSON 2, PART 2: contact form --- */
+.contact-form {
+  max-width: 560px;
+  margin-top: 28px;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;                   /* puts the label on its own line, above the box */
+  margin-bottom: 6px;
+  font-family: Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: var(--heading);
+}
+
+.field input,
+.field textarea {                   /* a comma means: use this for both */
+  width: 100%;
+  padding: 12px 14px;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--box-line);
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+}
+
+.field textarea {
+  display: block;
+  resize: vertical;                 /* visitors can make it taller, but not wider */
+}
+
+.field input:focus,
+.field textarea:focus {             /* :focus = the box someone is typing in now */
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+}
+
+.field [aria-invalid="true"] {      /* JavaScript marks a box that has a mistake */
+  border-color: var(--error);
+}
+
+.error {
+  color: var(--error);
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+}
+
+.contact-form .button {
+  border: none;                     /* removes the browser's default button border */
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.form-note {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.form-status {
+  margin-top: 10px;
+  font-weight: bold;
 }
 
 /* --- Footer --- */

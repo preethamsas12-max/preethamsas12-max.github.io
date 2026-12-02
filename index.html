@@ -71,8 +71,42 @@
   <!-- ===== CONTACT ===== -->
   <section id="contact" class="section">
     <h2>Contact</h2>
-    <p>Email: <a href="mailto:preetham.lawgrad@gmail.com">preetham.lawgrad@gmail.com</a></p>
+    <p>Email: <a href="mailto:preetham.sas12@gmail.com">preetham.sas12@gmail.com</a></p>
     <p>City: Hyderabad, India</p>
+
+    <!-- LESSON 2, PART 2: CONTACT FORM
+         label    = the words above a box. for="name" joins it to the box with id="name"
+         input    = a one-line box        textarea = a bigger box for long text
+         novalidate = "browser, don't show your own error pop-ups, our JavaScript will check" -->
+    <form id="contact-form" class="contact-form" novalidate>
+      <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" maxlength="80" aria-describedby="name-error">
+        <p id="name-error" class="error"></p>   <!-- empty until there is a mistake to show -->
+      </div>
+
+      <div class="field">
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="email-error">
+        <p id="email-error" class="error"></p>
+      </div>
+
+       <div class="field">
+        <label for="phone">Your phone (optional)</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20" aria-describedby="phone-error">
+        <p id="phone-error" class="error"></p>
+      </div>
+
+      <div class="field">
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" rows="5" maxlength="600" aria-describedby="message-error"></textarea>
+        <p id="message-error" class="error"></p>
+      </div>
+
+      <button class="button" type="submit">Send message</button>
+      <p class="form-note">This opens your email app with the message ready to send.</p>
+      <p id="form-status" class="form-status" role="status"></p>
+    </form>
   </section>
 
   <footer class="footer">
@@ -81,5 +115,6 @@
 
   <!-- LESSON 2: connects our JavaScript file. It is LAST so the button already exists when it runs -->
   <script src="script.js"></script>
+  <script src="contact.js"></script>   <!-- LESSON 2, PART 2: the contact form's JavaScript -->
 </body>
 </html>
