@@ -62,9 +62,9 @@ const hour = new Date().getHours();
 const eyebrow = document.querySelector(".eyebrow");
 
 if (hour < 12) {
-  eyebrow.textContent = "Good morning · Legal & Tax Tech";
-} else if (hour >= 12 && hour < 17) {
-  eyebrow.textContent = "Good Afternoon · Legal & Tax Tech";
+  eyebrow.textContent = "Good morning · Law Graduate · Legal & Tax Tech";
+} else if (hour < 17) {
+  eyebrow.textContent = "Good afternoon · Law Graduate · Legal & Tax Tech";
 } else {
-  eyebrow.textContent = "Good evening · Legal & Tax Tech";
+  eyebrow.textContent = "Good evening · Law Graduate · Legal & Tax Tech";
 }

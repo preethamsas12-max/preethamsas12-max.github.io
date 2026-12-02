@@ -26,8 +26,8 @@ body.dark {
   --text: #e8e6e0;
   --muted: #a9b0bf;
   --heading: #f3e9c6;
-  --card: #1a2336;
-  --line: #2e3a52;
+  --card: #262626;
+  --line: #3a3a3a;
 }
 
 /* --- Basic reset: same starting point in every browser --- */
